@@ -1,0 +1,4 @@
+[install]
+# Hoisted node_modules so tsc can resolve transitive type packages
+# (@types/bun, @ai-sdk/provider-utils). Matches the project's original layout.
+linker = "hoisted"

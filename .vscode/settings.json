@@ -1,0 +1,5 @@
+{
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "prisma-smart-formatter.typescript.defaultFormatter": "esbenp.prettier-vscode",
+  "prisma-smart-formatter.typescriptreact.defaultFormatter": "esbenp.prettier-vscode"
+}
